@@ -1,6 +1,5 @@
-## Reviewer-response experiment scripts (non-invasive)
 
-This folder contains standalone scripts to address common reviewer requests (multi-seed runs, basic significance testing, class-imbalance handling, and ablations) **without modifying the existing training code** in the repo.
+This folder contains standalone scripts (multi-seed runs, basic significance testing, class-imbalance handling, and ablations).
 
 If your YAML points `MODEL.PRETRAINED` to a checkpoint that doesn't exist on this machine, add `--no-pretrained`.
 
